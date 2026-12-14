@@ -1,0 +1,8 @@
+// Domain models are intentionally absent: designing them is your task (Module 5).
+generator client {
+  provider = "prisma-client-js"
+}
+
+datasource db {
+  provider = "postgresql"
+}
